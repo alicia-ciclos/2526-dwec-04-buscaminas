@@ -20,4 +20,7 @@ function main() {
     casilla.classList.add('casilla-vacia')
 
     if(casilla.classList.contains('casilla')) {  }
+
+    const tablero = document.getElementById('tablero')
+    tablero.appendChild(casilla)
 }
